@@ -1,3 +1,8 @@
-.experience-container{
-    width: 100%;
+.experience__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.experience__item + .experience__item {
+  border-top: 1px solid var(--rule);
 }

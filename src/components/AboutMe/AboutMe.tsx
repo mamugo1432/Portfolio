@@ -1,12 +1,17 @@
+import { ui } from '../../data/labels';
+import { profile } from '../../data/profile';
 import './AboutMe.css';
 
-export default function AboutMe(){
-    return(
-        <>
-        <div className='container-section'>
-        <h2>Sobre Mí</h2>
-        <p id="aboutMe-text">¡Hola! Me considero una persona curiosa, constante y con muchas ganas de aprender. Disfruto enfrentándome a nuevos retos, trabajando en equipo y aprovechando cada experiencia como una oportunidad para seguir creciendo.</p>
-        </div>
-        </>
-    );
+export default function AboutMe() {
+  return (
+    <section id="sobre-mi" className="section" aria-labelledby="about-title">
+      <div className="container">
+        <h2 id="about-title" className="section__title">
+          {ui.sections.about}
+        </h2>
+
+        <p className="about__bio">{profile.bio}</p>
+      </div>
+    </section>
+  );
 }

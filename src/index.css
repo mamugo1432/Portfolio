@@ -1,0 +1,129 @@
+/* ===== Tokens de diseño ===== */
+:root {
+  color-scheme: light;
+
+  /* Color */
+  --white: #ffffff;
+  --gray-50: #f3f4f2;
+  --black: #000000;
+  --muted: #4a4f4d;
+  --rule: #d7dad6;
+  --rule-strong: #000000;
+  --signal: #0b6e4f;
+  --signal-hover: #08543c;
+  --signal-light: #6fd3a8;
+  --on-black: #ffffff;
+  --on-black-muted: rgba(255, 255, 255, 0.72);
+  --on-black-rule: rgba(255, 255, 255, 0.24);
+
+  /* Tipografía */
+  --font-sans: 'Archivo Variable', Archivo, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem);
+  --text-2xl: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+  --text-hero: clamp(2.75rem, 1rem + 7vw, 5.75rem);
+  --text-email: clamp(1.5rem, 1rem + 2.5vw, 2.75rem);
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* Layout */
+  --container: 75rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --grid-gap: clamp(1rem, 2vw, 1.5rem);
+  --section-space: clamp(4rem, 8vw, 7.5rem);
+  --nav-height: 3.75rem;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ===== Reset ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--white);
+  color: var(--black);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+::selection {
+  background-color: var(--signal);
+  color: var(--white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

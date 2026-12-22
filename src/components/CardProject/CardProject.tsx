@@ -19,7 +19,6 @@ export default function CardProject({ project }: CardProjectProps) {
     <article className="project-card">
       <header className="project-card__header">
         <h3 className="project-card__title">{project.title}</h3>
-        <p className="project-card__summary">{project.summary}</p>
       </header>
 
       {visibleImages.length > 0 && (
